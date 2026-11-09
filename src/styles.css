@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+@import '@fontsource/barlow/latin-900-italic.css';
+@import '@fontsource/barlow-condensed/latin-400.css';
+@import '@fontsource/barlow-condensed/latin-500.css';
+@import '@fontsource/barlow-condensed/latin-700.css';
+@import '@fontsource/barlow-condensed/latin-900.css';
+
+/* Tokens da direção A — Aisle Blocks (07 Design System, 2026-11-09). */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 90rem;
+
+  --color-*: initial;
+  --color-bg: #ffffff;
+  --color-surface: #f1f2f6;
+  --color-ink: #101014;
+  --color-ink-soft: #4b4c57;
+  --color-on-dark: #ffffff;
+  --color-primary: #1b2be6;
+  --color-primary-hover: #1220b8;
+  --color-primary-pressed: #0d1784;
+  --color-ink-hover: #2c2c36;
+  --color-focus: #1b2be6;
+  --color-focus-on-color: #101014;
+  --color-error: #c21b0c;
+  --color-error-bg: #ffe8e5;
+  --color-success: #0b7a3e;
+  --color-success-bg: #e3f6ea;
+  --color-disabled: #c9cbd4;
+  --color-disabled-ink: #484a54;
+  --color-border: #101014;
+  --color-border-soft: #c9cbd4;
+  --color-block-blue: #1b2be6;
+  --color-block-yellow: #ffc800;
+  --color-block-red: #f0301f;
+  --color-block-black: #101014;
+  --color-block-pink: #ffb3d1;
+  --color-transparent: transparent;
+
+  /* Barlow Black Italic carrega a voz da loja; Barlow Condensed organiza sinalização e leitura. */
+  --font-display: 'Barlow', system-ui, sans-serif;
+  --font-sans: 'Barlow Condensed', system-ui, sans-serif;
+
+  /* Escalam do frame 390 até o 1440 (valores do 07 no desktop). */
+  --text-display-xl: clamp(3.5rem, 0.357rem + 10.71vw, 10rem);
+  --text-display-xl--line-height: 0.88;
+  --text-display-l: clamp(3rem, 1.514rem + 6.095vw, 7rem);
+  --text-display-l--line-height: 0.9;
+  --text-display-m: clamp(2.5rem, 1.757rem + 3.048vw, 4.5rem);
+  --text-display-m--line-height: 0.95;
+  --text-h1: clamp(2.5rem, 2.129rem + 1.524vw, 3.5rem);
+  --text-h1--line-height: 1;
+  --text-h2: clamp(2rem, 1.814rem + 0.762vw, 2.5rem);
+  --text-h2--line-height: 1.05;
+  --text-h3: clamp(1.5rem, 1.407rem + 0.381vw, 1.75rem);
+  --text-h3--line-height: 1.1;
+  --text-h4: 1.375rem;
+  --text-h4--line-height: 1.15;
+  --text-body-l: clamp(1.125rem, 1.079rem + 0.19vw, 1.25rem);
+  --text-body-l--line-height: 1.4;
+  --text-body-m: 1.125rem;
+  --text-body-m--line-height: 1.45;
+  --text-body-s: 1rem;
+  --text-body-s--line-height: 1.4;
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.2;
+  --text-button: 1.25rem;
+  --text-button--line-height: 1.2;
+  --text-button-s: 1.125rem;
+  --text-button-s--line-height: 1.2;
+  --text-price-xl: clamp(5rem, 4.071rem + 3.81vw, 7.5rem);
+  --text-price-xl--line-height: 0.9;
+  --text-price-l: clamp(2.5rem, 2.129rem + 1.524vw, 3.5rem);
+  --text-price-l--line-height: 1;
+  --text-price-s: 1.375rem;
+  --text-price-s--line-height: 1.2;
+  --text-aisle: clamp(1.25rem, 0.879rem + 1.524vw, 2.25rem);
+  --text-aisle--line-height: 1;
+
+  --radius-*: initial;
+  --radius-sm: 4px;
+  --radius-full: 999px;
+
+  --motion-duration-fast: 120ms;
+  --motion-duration-base: 240ms;
+  --motion-duration-slow: 480ms;
+  --motion-duration-fan: 720ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-fan-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg font-sans text-body-m font-medium text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-block-yellow);
+    color: var(--color-ink);
+  }
+  /* 07: anel de 3 px com 2 px de afastamento. Azul sobre branco; preto sobre blocos de cor (.on-color). */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+  .on-color :focus-visible,
+  .on-color:focus-visible {
+    outline-color: var(--color-focus-on-color);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Rótulo: Barlow Condensed Bold 14, caixa alta. */
+@utility label {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Voz da loja: Barlow Black Italic. */
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+/* Placa de corredor: Barlow Condensed Black, caixa alta. */
+@utility aisle {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}

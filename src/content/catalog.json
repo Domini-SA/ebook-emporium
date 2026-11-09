@@ -1,0 +1,758 @@
+{
+  "pricePerTitle": 19,
+  "departments": [
+    {
+      "slug": "money",
+      "name": "Money",
+      "blurb": "Plain-language guides to budgets, bills, debt and savings, for people who would rather fix it in a weekend than read about it for a year.",
+      "tile": "black",
+      "stage": "blue",
+      "cover": "money"
+    },
+    {
+      "slug": "kitchen",
+      "name": "Kitchen",
+      "blurb": "Cooking guides for real weeknights: planning, batch cooking, baking in small spaces and the basics nobody taught you.",
+      "tile": "blue",
+      "stage": "red",
+      "cover": "kitchen"
+    },
+    {
+      "slug": "home-garden",
+      "name": "Home & Garden",
+      "blurb": "Small spaces, small repairs and things that grow: practical projects you can start this Saturday.",
+      "tile": "pink",
+      "stage": "yellow",
+      "cover": "home"
+    },
+    {
+      "slug": "work",
+      "name": "Work",
+      "blurb": "Meetings, writing and the first months of a new job, with templates you can use on Monday.",
+      "tile": "red",
+      "stage": "yellow",
+      "cover": "work"
+    },
+    {
+      "slug": "travel",
+      "name": "Travel",
+      "blurb": "Packing lists, short city breaks and trips with kids, planned so the trip feels like time off.",
+      "tile": "yellow",
+      "stage": "blue",
+      "cover": "travel"
+    },
+    {
+      "slug": "hobbies",
+      "name": "Hobbies",
+      "blurb": "Drawing, music, film and yarn: beginner guides that get you to a first finished piece.",
+      "tile": "black",
+      "stage": "pink",
+      "cover": "hobbies"
+    }
+  ],
+  "titles": [
+    {
+      "slug": "weeknight-dinners-sorted",
+      "dept": "kitchen",
+      "title": "Weeknight Dinners, Sorted",
+      "topic": "Planning",
+      "promise": "Thirty dinners from twelve pantry staples, a Sunday prep routine and four weeks of printable menus. For people who get home at seven and still want to cook.",
+      "added": "2026-10-20",
+      "updated": "October 2026",
+      "extras": "4 printable menus, shopping lists",
+      "counter": true,
+      "chapters": [
+        [
+          "The 20-minute pantry",
+          "Twelve staples that turn into thirty dinners, with a shopping list you can print.",
+          18
+        ],
+        ["One pan, five nights", "A rotation plan that reuses the same base without repeating a meal.", 24],
+        ["Cook once, eat twice", "How to plan leftovers that taste like a new dish the next day.", 22],
+        ["Sunday in 45 minutes", "The prep routine: what to chop, cook and store for the week.", 16],
+        ["Feeding picky eaters", "Build-your-own plates that keep one dinner for everyone.", 20],
+        ["Four weeks of menus", "Printable plans with shopping lists, sorted by store aisle.", 42]
+      ],
+      "fit": [
+        "You cook 3-5 nights a week and run out of ideas",
+        "You want a plan, not 400 recipes",
+        "You like printing a list and shopping once"
+      ],
+      "skip": [
+        "You are looking for advanced technique",
+        "You follow a strict medical diet (talk to a dietitian)",
+        "You want video lessons"
+      ],
+      "faq": {
+        "q": "Is it metric or US units?",
+        "a": "Both. Every recipe lists cups and spoons first, with grams and milliliters next to them."
+      }
+    },
+    {
+      "slug": "batch-cook-sundays",
+      "dept": "kitchen",
+      "title": "Batch Cook Sundays",
+      "topic": "Planning",
+      "promise": "Two hours on Sunday, five lunches and three dinners in the fridge. A repeatable routine with containers, timings and a cooling plan.",
+      "added": "2026-10-02",
+      "updated": "October 2026",
+      "extras": "6 batch plans, a container guide",
+      "chapters": [
+        ["The two-hour window", "How to order the oven, the stove and the cutting board so nothing waits.", 22],
+        ["Grains and beans in bulk", "Cook once, portion, freeze: amounts for one, two or four people.", 26],
+        ["Sauces that change everything", "Five sauces that turn the same base into different meals.", 24],
+        ["Cool, store, label", "Safe cooling times and a labeling system that actually gets used.", 18],
+        ["Six weeks of batch plans", "Printable plans with shopping lists and a timing sheet.", 38]
+      ],
+      "fit": [
+        "Your weekdays leave no time to cook",
+        "You have one free block on the weekend",
+        "You want lunches sorted, not just dinners"
+      ],
+      "skip": [
+        "You dislike eating the same base twice",
+        "You have a very small freezer and fridge",
+        "You want gourmet plating"
+      ]
+    },
+    {
+      "slug": "the-small-kitchen-baker",
+      "dept": "kitchen",
+      "title": "The Small-Kitchen Baker",
+      "topic": "Baking",
+      "promise": "Bread, cookies and one good cake from a counter the size of a cutting board. Small batches, few tools, no stand mixer.",
+      "added": "2026-09-18",
+      "updated": "September 2026",
+      "extras": "a small-batch conversion chart",
+      "chapters": [
+        ["Five tools, not fifty", "What you need to start baking, and what can wait.", 16],
+        ["Small-batch bread", "One loaf, by hand, on a weeknight schedule.", 26],
+        ["Cookies by the dozen", "Doughs you can freeze and bake six at a time.", 22],
+        ["One good cake", "A single sponge, four ways to finish it.", 24],
+        ["When it goes wrong", "Dense, flat, burnt: what happened and how to fix it next time.", 22]
+      ],
+      "fit": [
+        "You have a small kitchen and a regular oven",
+        "You want a few reliable bakes, not a course",
+        "You bake for one or two people"
+      ],
+      "skip": [
+        "You already bake sourdough every week",
+        "You want decorated celebration cakes",
+        "You do not have an oven"
+      ]
+    },
+    {
+      "slug": "the-five-ingredient-week",
+      "dept": "kitchen",
+      "title": "The Five-Ingredient Week",
+      "topic": "Planning",
+      "promise": "Seven dinners, five ingredients each, plus the salt, oil and pepper you already own. A short plan for the busiest weeks.",
+      "added": "2026-08-30",
+      "updated": "August 2026",
+      "extras": "a printable week plan",
+      "chapters": [
+        ["What counts as an ingredient", "The rules of the plan, and the pantry you can skip counting.", 12],
+        ["Monday to Wednesday", "Three dinners that share two ingredients.", 20],
+        ["Thursday to Sunday", "Four dinners that use up what is left.", 22],
+        ["Swaps that keep it at five", "Vegetarian, dairy-free and budget swaps.", 16],
+        ["Your week on one page", "The plan and shopping list, ready to print.", 18]
+      ],
+      "fit": [
+        "You have a busy week ahead and want one plan",
+        "You like short shopping lists",
+        "You are new to cooking"
+      ],
+      "skip": [
+        "You want a large recipe collection",
+        "You cook elaborate weekend meals",
+        "You need strict allergy guidance"
+      ]
+    },
+    {
+      "slug": "soups-for-every-season",
+      "dept": "kitchen",
+      "title": "Soups for Every Season",
+      "topic": "Basics",
+      "promise": "Twenty-four soups built on four bases, so you can cook with what the season and your fridge give you.",
+      "added": "2026-08-12",
+      "updated": "August 2026",
+      "extras": "a seasonal produce chart",
+      "chapters": [
+        ["Four bases", "Broth, purée, bean and noodle soups: the method behind each.", 24],
+        ["Spring and summer", "Light soups, some served cold.", 20],
+        ["Autumn and winter", "Thick soups that freeze well.", 22],
+        ["Stock without fuss", "Scraps, a pot and an hour.", 16],
+        ["Bread and toppings", "Small things that make a bowl a meal.", 22]
+      ],
+      "fit": ["You like one-pot cooking", "You want to waste less produce", "You cook in batches for the freezer"],
+      "skip": [
+        "You need a single fixed meal plan",
+        "You dislike soup as a main meal",
+        "You want restaurant-style recipes"
+      ]
+    },
+    {
+      "slug": "lunchboxes-without-panic",
+      "dept": "kitchen",
+      "title": "Lunchboxes Without Panic",
+      "topic": "Planning",
+      "promise": "A month of school and work lunches that pack in ten minutes, with a mix-and-match grid kids can use themselves.",
+      "added": "2026-07-28",
+      "updated": "July 2026",
+      "extras": "a mix-and-match grid",
+      "chapters": [
+        ["The ten-minute rule", "What to prep the night before and what to pack in the morning.", 12],
+        ["The mix-and-match grid", "One main, one fruit, one crunch, one treat.", 16],
+        ["Food that travels", "What stays fresh until noon without a fridge.", 14],
+        ["Four weeks of boxes", "A printable month, with shopping lists.", 22],
+        ["Getting kids to pack", "How to hand the job over, a little at a time.", 12]
+      ],
+      "fit": ["You pack lunches every weekday", "You want kids to help", "You need quick, not fancy"],
+      "skip": [
+        "Your school has strict allergy rules you need advice on",
+        "You buy lunch most days",
+        "You want bento-style art"
+      ]
+    },
+    {
+      "slug": "knife-skills-at-home",
+      "dept": "kitchen",
+      "title": "Knife Skills at Home",
+      "topic": "Basics",
+      "promise": "Hold, cut, sharpen and store a knife safely, with step-by-step drawings for the twelve cuts you will use most.",
+      "added": "2026-07-10",
+      "updated": "July 2026",
+      "extras": "12 step-by-step cut drawings",
+      "chapters": [
+        ["One good knife", "What to buy, what to skip and how to hold it.", 14],
+        ["The claw and the rock", "The two moves that make every cut safer.", 16],
+        ["Twelve everyday cuts", "Onion to herbs, drawn step by step.", 32],
+        ["Keeping it sharp", "Honing, sharpening and when to pay someone.", 16],
+        ["A practice week", "Seven short sessions with a dinner at the end.", 14]
+      ],
+      "fit": ["You chop slowly or nervously", "You want to cook faster", "You learn well from drawings"],
+      "skip": ["You already cook professionally", "You want a buying guide only", "You prefer video"]
+    },
+    {
+      "slug": "spice-shelf-basics",
+      "dept": "kitchen",
+      "title": "Spice Shelf Basics",
+      "topic": "Basics",
+      "promise": "Twelve spices, what each one does and how to combine them, so the shelf stops being a museum.",
+      "added": "2026-06-22",
+      "updated": "June 2026",
+      "extras": "a pairing chart",
+      "chapters": [
+        ["The twelve-jar shelf", "What to keep, what to toss and how long it lasts.", 12],
+        ["Warm, bright, smoky", "Three families of flavor and how to tell them apart.", 14],
+        ["Five blends to make", "Mixes you can make in a jar in five minutes.", 16],
+        ["When to add what", "Bloom, toast, finish: timing changes everything.", 12],
+        ["The pairing chart", "A printable chart for the inside of a cupboard door.", 14]
+      ],
+      "fit": ["Your food tastes flat and you are not sure why", "You own spices you never use", "You like quick reads"],
+      "skip": ["You want a world cuisine encyclopedia", "You grow and dry your own herbs", "You want full recipes"]
+    },
+    {
+      "slug": "bread-on-a-weeknight",
+      "dept": "kitchen",
+      "title": "Bread on a Weeknight",
+      "topic": "Baking",
+      "promise": "Mix after work, bake after dinner. Six breads with timings that fit around a normal evening.",
+      "added": "2026-06-05",
+      "updated": "June 2026",
+      "extras": "an evening timing sheet",
+      "chapters": [
+        ["The evening schedule", "How to fit rising time around dinner and dishes.", 14],
+        ["A no-knead loaf", "The first bread to master.", 20],
+        ["Flatbreads in a pan", "Bread without the oven.", 18],
+        ["Rolls and buns", "Shaping by hand, step by step.", 22],
+        ["Keeping bread fresh", "Storing, freezing and reviving a loaf.", 22]
+      ],
+      "fit": ["You want fresh bread on weekdays", "You are new to yeast", "You bake with a regular oven"],
+      "skip": ["You want sourdough starters", "You need gluten-free baking", "You bake for a business"]
+    },
+    {
+      "slug": "the-freezer-plan",
+      "dept": "kitchen",
+      "title": "The Freezer Plan",
+      "topic": "Planning",
+      "promise": "Fill the freezer once a month with meals that reheat well, and know exactly what is in there.",
+      "added": "2026-05-19",
+      "updated": "May 2026",
+      "extras": "a freezer inventory sheet",
+      "chapters": [
+        ["What freezes well", "And what turns to mush.", 14],
+        ["The monthly cook-up", "A three-hour plan for twelve meals.", 22],
+        ["Thaw and reheat", "Safe thawing and reheating times.", 14],
+        ["The inventory sheet", "A list on the door, so nothing gets lost.", 12],
+        ["Twelve freezer recipes", "Doubled, portioned and labeled.", 22]
+      ],
+      "fit": ["You have a freezer with some space", "You like cooking in one big session", "You want backup dinners"],
+      "skip": ["You only have an ice-cube freezer", "You prefer cooking fresh every day", "You need medical diet plans"]
+    },
+    {
+      "slug": "budget-in-a-weekend",
+      "dept": "money",
+      "title": "Budget in a Weekend",
+      "topic": "Budgeting",
+      "promise": "Two days, one spreadsheet and a plan you will still follow in March. Built for people who have tried budgeting apps and quit.",
+      "added": "2026-10-14",
+      "updated": "October 2026",
+      "extras": "a budget spreadsheet, a monthly check-in sheet",
+      "counter": true,
+      "chapters": [
+        ["Saturday morning: the real numbers", "Three months of statements, sorted in an hour.", 18],
+        ["Saturday afternoon: the four buckets", "Fixed, flexible, future, fun.", 20],
+        ["Sunday morning: the plan", "Set amounts you can live with.", 18],
+        ["Sunday afternoon: automate it", "Move money on payday so you do not have to decide.", 20],
+        ["The monthly check-in", "Twenty minutes a month to keep it working.", 20]
+      ],
+      "fit": [
+        "You have tried budgeting and quit",
+        "You want one weekend, not a new habit",
+        "You use a bank account and a card"
+      ],
+      "skip": [
+        "You need debt or legal advice for your situation",
+        "You want investment picks",
+        "You run a business budget"
+      ],
+      "faq": {
+        "q": "Do I need special software?",
+        "a": "No. The spreadsheet works in Google Sheets, Excel and Numbers, and there is a printable version."
+      }
+    },
+    {
+      "slug": "the-debt-free-calendar",
+      "dept": "money",
+      "title": "The Debt-Free Calendar",
+      "topic": "Debt",
+      "promise": "List every debt, pick a method and see the month each one ends. A calendar you can put on the fridge.",
+      "added": "2026-09-25",
+      "updated": "September 2026",
+      "extras": "a payoff calendar, a debt list template",
+      "chapters": [
+        ["The full list", "Every balance, rate and due date in one place.", 14],
+        ["Snowball or avalanche", "Two payoff methods and how to choose.", 16],
+        ["Your payoff calendar", "Fill in the month each debt ends.", 16],
+        ["Finding the extra", "Small, repeatable ways to add to payments.", 14],
+        ["When a month goes wrong", "How to get back on the calendar.", 14]
+      ],
+      "fit": [
+        "You have several debts and no plan",
+        "You like seeing progress on paper",
+        "You can make the minimum payments"
+      ],
+      "skip": [
+        "You cannot make minimum payments (talk to a nonprofit credit counselor)",
+        "You need legal help with collectors",
+        "You want investing advice"
+      ]
+    },
+    {
+      "slug": "bills-on-autopilot",
+      "dept": "money",
+      "title": "Bills on Autopilot",
+      "topic": "Budgeting",
+      "promise": "Set up your accounts so bills pay themselves, savings move on payday and nothing is ever late.",
+      "added": "2026-08-20",
+      "updated": "August 2026",
+      "extras": "a bill calendar, a payday checklist",
+      "chapters": [
+        ["The bill inventory", "Every recurring payment, found and listed.", 16],
+        ["One bills account", "Why a separate account makes everything simpler.", 16],
+        ["Payday on autopilot", "The order money should move in.", 18],
+        ["Cancel and renegotiate", "Scripts for subscriptions and providers.", 16],
+        ["The yearly review", "One afternoon a year to check it still fits.", 16]
+      ],
+      "fit": ["You have paid a bill late more than once", "You want less to think about", "You have a regular income"],
+      "skip": [
+        "Your income changes a lot month to month",
+        "You need tax advice",
+        "You want budgeting basics first (see Budget in a Weekend)"
+      ]
+    },
+    {
+      "slug": "your-first-emergency-fund",
+      "dept": "money",
+      "title": "Your First Emergency Fund",
+      "topic": "Saving",
+      "promise": "Save your first $1,000, then one month of expenses, with a plan that works on a tight budget.",
+      "added": "2026-07-15",
+      "updated": "July 2026",
+      "extras": "a savings tracker",
+      "chapters": [
+        ["How much is enough", "Pick a first target you can reach.", 12],
+        ["Where to keep it", "Accounts that are safe and easy to reach, but not too easy.", 14],
+        ["Finding the first $100", "Quick wins from what you already spend.", 14],
+        ["Keeping it growing", "Automatic transfers and windfalls.", 14],
+        ["When you use it", "What counts as an emergency, and how to refill it.", 16]
+      ],
+      "fit": ["You have little or no savings", "You want a first step, not a full plan", "You like trackers"],
+      "skip": ["You already have months of savings", "You want to invest", "You need personal financial advice"]
+    },
+    {
+      "slug": "money-talks-for-couples",
+      "dept": "money",
+      "title": "Money Talks for Couples",
+      "topic": "Budgeting",
+      "promise": "Five short conversations, with prompts, to agree on shared bills, savings and spending money without a fight.",
+      "added": "2026-06-10",
+      "updated": "June 2026",
+      "extras": "conversation cards, a shared budget template",
+      "chapters": [
+        ["Before the first talk", "Ground rules that keep it calm.", 14],
+        ["Talk 1: what money means to you", "Prompts to understand each other first.", 16],
+        ["Talk 2 and 3: bills and savings", "Who pays what, and how much to set aside.", 22],
+        ["Talk 4 and 5: spending and goals", "Personal money, shared plans.", 20],
+        ["The monthly money date", "Thirty minutes to stay on the same page.", 16]
+      ],
+      "fit": [
+        "You share bills with a partner",
+        "You avoid money talks because they get tense",
+        "You want structure, not therapy"
+      ],
+      "skip": [
+        "There is financial control or abuse in the relationship (please contact a support line)",
+        "You need legal advice on separation",
+        "You keep finances fully separate and happy"
+      ]
+    },
+    {
+      "slug": "balcony-vegetables",
+      "dept": "home-garden",
+      "title": "Balcony Vegetables",
+      "topic": "Garden",
+      "promise": "Grow salad, herbs and tomatoes in pots on a balcony or a sunny window, from the first seed to the first harvest.",
+      "added": "2026-10-08",
+      "updated": "October 2026",
+      "extras": "a planting calendar, a pot-size chart",
+      "counter": true,
+      "chapters": [
+        ["Read your light", "How many hours of sun you get, and what grows with it.", 18],
+        ["Pots, soil, water", "The setup that prevents most problems.", 22],
+        ["Eight easy crops", "From lettuce to cherry tomatoes.", 26],
+        ["The weekly round", "Ten minutes of care a week.", 16],
+        ["Harvest and next season", "Picking, saving seeds and planning ahead.", 20]
+      ],
+      "fit": ["You have a balcony or a sunny window", "You have never grown food", "You want a small, steady harvest"],
+      "skip": ["You have a full backyard plot", "You want commercial growing", "You get no direct sun at all"]
+    },
+    {
+      "slug": "declutter-one-room-a-day",
+      "dept": "home-garden",
+      "title": "Declutter One Room a Day",
+      "topic": "Home",
+      "promise": "A seven-day plan, one room a day, with a box system that decides for you when you cannot.",
+      "added": "2026-09-12",
+      "updated": "September 2026",
+      "extras": "a seven-day checklist, box labels",
+      "chapters": [
+        ["The four-box system", "Keep, give, sell, toss, and the rules for each.", 14],
+        ["Kitchen and bathroom", "Days one and two: the quick wins.", 18],
+        ["Bedroom and closet", "Days three and four: clothes without guilt.", 20],
+        ["Living room and paper", "Days five and six: surfaces and files.", 18],
+        ["Day seven and after", "Getting it out of the house, and keeping it out.", 16]
+      ],
+      "fit": ["Your home feels full", "You want a short, fixed plan", "You find it hard to decide what to keep"],
+      "skip": [
+        "You are clearing a whole estate",
+        "You want interior design ideas",
+        "Hoarding is causing distress (a professional can help)"
+      ]
+    },
+    {
+      "slug": "houseplants-that-forgive",
+      "dept": "home-garden",
+      "title": "Houseplants That Forgive",
+      "topic": "Garden",
+      "promise": "Twelve hard-to-kill plants, matched to your light and your memory, with a watering plan you will actually follow.",
+      "added": "2026-07-22",
+      "updated": "July 2026",
+      "extras": "a plant-matching chart",
+      "chapters": [
+        ["Match the plant to the spot", "Light levels in plain words.", 14],
+        ["Twelve forgiving plants", "One page each, with care at a glance.", 26],
+        ["Watering without guessing", "The finger test and a simple schedule.", 12],
+        ["Repotting once a year", "When and how, step by step.", 14],
+        ["What the leaves are telling you", "Yellow, brown, droopy: what to do.", 12]
+      ],
+      "fit": ["You have killed a plant or two", "You want a few green things at home", "You like quick reads"],
+      "skip": [
+        "You collect rare plants",
+        "You need pet-safety advice for a specific animal (ask your vet)",
+        "You want outdoor gardening"
+      ]
+    },
+    {
+      "slug": "small-repairs-saturday",
+      "dept": "home-garden",
+      "title": "Small Repairs, Saturday",
+      "topic": "Home",
+      "promise": "Fix the drip, the squeak, the wobble and the hole in the wall with a basic toolkit and one free morning.",
+      "added": "2026-05-30",
+      "updated": "May 2026",
+      "extras": "a toolkit list, safety checklist",
+      "chapters": [
+        ["A ten-tool kit", "What to buy first, and what to borrow.", 14],
+        ["Water: drips and clogs", "Faucets, drains and running toilets.", 22],
+        ["Walls: holes and hanging", "Patching and hanging things straight.", 20],
+        ["Doors and furniture", "Squeaks, sticks and wobbles.", 18],
+        ["When to call a pro", "Electrical, gas and structure: stop here.", 20]
+      ],
+      "fit": [
+        "You rent or own and want to fix small things",
+        "You have never used a drill",
+        "You like step-by-step drawings"
+      ],
+      "skip": [
+        "You need electrical or gas work (always hire a licensed pro)",
+        "You are renovating a room",
+        "You already do your own repairs"
+      ]
+    },
+    {
+      "slug": "better-meetings",
+      "dept": "work",
+      "title": "Better Meetings",
+      "topic": "Meetings",
+      "promise": "Shorter meetings with a clear purpose, an agenda that fits on a card and notes people actually read.",
+      "added": "2026-10-01",
+      "updated": "October 2026",
+      "extras": "agenda cards, a notes template",
+      "chapters": [
+        ["Does this need a meeting", "A two-question test before you book anything.", 14],
+        ["The agenda card", "Purpose, decisions, time: on one card.", 18],
+        ["Running the room", "Start on time, keep to topic, end early.", 20],
+        ["Remote and hybrid", "Making sure everyone gets heard.", 18],
+        ["Notes that get read", "Decisions, owners, dates, sent in ten minutes.", 22]
+      ],
+      "fit": ["You run or attend too many meetings", "You want templates for Monday", "You lead a small team"],
+      "skip": ["You want large conference planning", "You need HR or legal guidance", "You rarely have meetings"]
+    },
+    {
+      "slug": "the-two-hour-focus-block",
+      "dept": "work",
+      "title": "The Two-Hour Focus Block",
+      "topic": "Focus",
+      "promise": "Protect two hours a day for the work that matters, with a calendar setup and scripts for saying no.",
+      "added": "2026-08-25",
+      "updated": "August 2026",
+      "extras": "a weekly focus planner",
+      "chapters": [
+        ["Why two hours", "The case for one protected block a day.", 12],
+        ["Find and defend the block", "Calendar setups that hold.", 18],
+        ["Inside the block", "Starting, staying and stopping well.", 18],
+        ["Saying no, kindly", "Scripts for colleagues and managers.", 16],
+        ["The weekly review", "Fifteen minutes to plan next week's blocks.", 16]
+      ],
+      "fit": [
+        "Your day is all interruptions",
+        "You do writing, design, code or analysis",
+        "You can control part of your calendar"
+      ],
+      "skip": [
+        "Your job is fully on-call",
+        "You want ADHD or medical advice (talk to a clinician)",
+        "You manage a large org's calendar"
+      ]
+    },
+    {
+      "slug": "write-it-shorter",
+      "dept": "work",
+      "title": "Write It Shorter",
+      "topic": "Writing",
+      "promise": "Emails, updates and docs that get read: cut the length in half without losing the point.",
+      "added": "2026-07-05",
+      "updated": "July 2026",
+      "extras": "before-and-after examples",
+      "chapters": [
+        ["Lead with the ask", "Put the point in the first line.", 12],
+        ["Cut, then cut again", "Words, sentences and whole paragraphs to drop.", 16],
+        ["Structure for skimmers", "Headings, lists and bold that help.", 14],
+        ["Updates and reports", "A weekly update template.", 14],
+        ["Twenty before-and-afters", "Real-world rewrites, explained.", 16]
+      ],
+      "fit": ["Your emails get skimmed or ignored", "You write updates for busy people", "You like examples"],
+      "skip": ["You want fiction or creative writing", "You need academic writing rules", "You want grammar drills"]
+    },
+    {
+      "slug": "your-first-90-days",
+      "dept": "work",
+      "title": "Your First 90 Days",
+      "topic": "Career",
+      "promise": "Start a new job well: who to meet, what to learn and how to show progress in the first three months.",
+      "added": "2026-06-15",
+      "updated": "June 2026",
+      "extras": "a 90-day plan, a one-on-one template",
+      "chapters": [
+        ["Before day one", "Questions to ask and things to set up.", 16],
+        ["Days 1-30: listen", "Who to meet and what to write down.", 22],
+        ["Days 31-60: contribute", "Pick one early win.", 20],
+        ["Days 61-90: own it", "Agree on goals for the next quarter.", 20],
+        ["Working with your manager", "One-on-ones that help both of you.", 20]
+      ],
+      "fit": [
+        "You are starting a new job or role",
+        "You want a structure for the first months",
+        "You work in an office or remote team"
+      ],
+      "skip": [
+        "You are an executive with a board",
+        "You need legal advice on contracts",
+        "You are looking for a job search guide"
+      ]
+    },
+    {
+      "slug": "pack-light",
+      "dept": "travel",
+      "title": "Pack Light",
+      "topic": "Packing",
+      "promise": "One carry-on for any trip up to two weeks, with packing lists by climate and a system for laundry on the road.",
+      "added": "2026-09-30",
+      "updated": "September 2026",
+      "extras": "6 packing lists by climate",
+      "counter": true,
+      "chapters": [
+        ["The one-bag rule", "Why it works and what it takes.", 14],
+        ["The capsule wardrobe", "Ten pieces, twenty outfits.", 18],
+        ["Toiletries and tech", "Small, few and shared.", 14],
+        ["Laundry on the road", "Sink, laundromat or hotel: a simple plan.", 14],
+        ["Six packing lists", "Hot, cold, rainy, city, beach, business.", 24]
+      ],
+      "fit": ["You check a bag and wish you did not", "You travel up to two weeks at a time", "You like lists"],
+      "skip": ["You travel with ski or dive gear", "You need medical travel advice", "You want destination guides"]
+    },
+    {
+      "slug": "the-weekend-city-break",
+      "dept": "travel",
+      "title": "The Weekend City Break",
+      "topic": "Planning",
+      "promise": "Plan a two-night city trip in an evening: where to stay, what to book ahead and a loose plan that leaves room to wander.",
+      "added": "2026-08-08",
+      "updated": "August 2026",
+      "extras": "a trip-planning sheet",
+      "chapters": [
+        ["Choosing the city", "Time, budget and travel distance.", 14],
+        ["Where to stay", "Neighborhoods over hotels.", 18],
+        ["Book ahead, leave open", "What sells out and what does not.", 18],
+        ["The loose itinerary", "One plan per half-day, no more.", 20],
+        ["Getting around", "Transit passes, walking and timing.", 20]
+      ],
+      "fit": [
+        "You have two or three days off",
+        "You want a plan without over-planning",
+        "You travel solo or as a pair"
+      ],
+      "skip": ["You want a specific city guide", "You travel with a large group", "You need visa or legal advice"]
+    },
+    {
+      "slug": "travel-with-kids-calmly",
+      "dept": "travel",
+      "title": "Travel with Kids, Calmly",
+      "topic": "Planning",
+      "promise": "Flights, car rides and hotel nights with children under ten, planned so the adults get a holiday too.",
+      "added": "2026-06-28",
+      "updated": "June 2026",
+      "extras": "packing lists by age, a travel-day plan",
+      "chapters": [
+        ["Pick the right trip", "Distance, pace and places that work with kids.", 18],
+        ["Packing by age", "Babies, toddlers and school-age kids.", 22],
+        ["The travel day", "Snacks, screens, sleep and the hour-by-hour plan.", 22],
+        ["Hotels and rentals", "Sleep setups and safety checks.", 18],
+        ["Keeping a rhythm", "Mornings out, afternoons slow.", 20]
+      ],
+      "fit": [
+        "You travel with children under ten",
+        "You want fewer meltdowns (theirs and yours)",
+        "You like checklists"
+      ],
+      "skip": [
+        "You need medical advice for a child's condition (ask your pediatrician)",
+        "You want adventure travel",
+        "You travel without kids"
+      ]
+    },
+    {
+      "slug": "start-sketching",
+      "dept": "hobbies",
+      "title": "Start Sketching",
+      "topic": "Drawing",
+      "promise": "Thirty short exercises that take you from wobbly lines to a full sketchbook page, with a pencil and ten minutes a day.",
+      "added": "2026-10-18",
+      "updated": "October 2026",
+      "extras": "30 exercises, practice sheets",
+      "chapters": [
+        ["A pencil and a page", "The only supplies you need.", 14],
+        ["Lines and shapes", "Warm-ups that steady your hand.", 22],
+        ["Seeing light and shadow", "Three values make a drawing look real.", 24],
+        ["Drawing what is in front of you", "Cups, plants, shoes and windows.", 26],
+        ["Your first sketchbook", "A thirty-day habit plan.", 24]
+      ],
+      "fit": ["You think you cannot draw", "You have ten minutes a day", "You want a calm, screen-free hobby"],
+      "skip": ["You already draw regularly", "You want digital illustration", "You want art theory"]
+    },
+    {
+      "slug": "ukulele-in-thirty-days",
+      "dept": "hobbies",
+      "title": "Ukulele in Thirty Days",
+      "topic": "Music",
+      "promise": "Four chords, a strumming pattern and your first full song in a month, with fifteen minutes of practice a day.",
+      "added": "2026-09-05",
+      "updated": "September 2026",
+      "extras": "chord charts, a practice log",
+      "chapters": [
+        ["Tune and hold", "Getting comfortable with the instrument.", 18],
+        ["Your first four chords", "C, G, Am, F, with finger drawings.", 26],
+        ["Strumming patterns", "Three patterns that fit most songs.", 24],
+        ["Changing chords smoothly", "Drills for the hardest part.", 24],
+        ["Your first song", "Putting it all together.", 26]
+      ],
+      "fit": [
+        "You have never played an instrument",
+        "You own or can borrow a ukulele",
+        "You can practice fifteen minutes a day"
+      ],
+      "skip": ["You already play guitar well", "You want music theory", "You need sheet music reading"]
+    },
+    {
+      "slug": "film-photography-basics",
+      "dept": "hobbies",
+      "title": "Film Photography Basics",
+      "topic": "Photography",
+      "promise": "Load a roll, read the light and get your first good frames back from the lab, with any old 35mm camera.",
+      "added": "2026-07-18",
+      "updated": "July 2026",
+      "extras": "an exposure cheat sheet",
+      "chapters": [
+        ["Choosing a camera and film", "What to look for second-hand.", 18],
+        ["Loading and shooting", "The first roll, step by step.", 18],
+        ["Reading the light", "The sunny-16 rule and a light meter app.", 22],
+        ["Composition on film", "Making each frame count.", 20],
+        ["Developing and scanning", "Working with a lab and reading the results.", 18]
+      ],
+      "fit": ["You have or want a 35mm film camera", "You want a slower kind of photography", "You like cheat sheets"],
+      "skip": ["You want to develop film at home", "You shoot only digital", "You want studio lighting"]
+    },
+    {
+      "slug": "knit-your-first-scarf",
+      "dept": "hobbies",
+      "title": "Knit Your First Scarf",
+      "topic": "Making",
+      "promise": "Cast on, knit, purl and cast off, with one simple scarf pattern from first stitch to finished piece.",
+      "added": "2026-05-25",
+      "updated": "May 2026",
+      "extras": "the scarf pattern, a stitch guide",
+      "chapters": [
+        ["Yarn and needles", "What to buy for a first project.", 12],
+        ["Casting on", "Step-by-step drawings.", 14],
+        ["Knit and purl", "The two stitches everything is made of.", 18],
+        ["Fixing mistakes", "Dropped stitches and holes.", 16],
+        ["The scarf, start to finish", "The full pattern and casting off.", 16]
+      ],
+      "fit": ["You have never knitted", "You want one finished project", "You learn well from drawings"],
+      "skip": ["You already knit sweaters", "You prefer crochet", "You want video lessons"]
+    }
+  ]
+}
