@@ -75,6 +75,7 @@ export const home = {
     formats: {
       title: FORMATS,
       body: 'Both files, no DRM. Read on a laptop, a phone, a tablet or an e-reader, and print the pages you need.',
+      photoAlt: 'An e-reader showing a page of text, resting on a stack of paperbacks on the grass',
     },
     worksheets: { title: 'Worksheets inside', body: 'Checklists, plans and templates at the end of each chapter.' },
     updates: { title: 'Free updates', body: 'Revised files land in your library.' },

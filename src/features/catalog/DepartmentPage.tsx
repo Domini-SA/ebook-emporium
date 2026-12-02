@@ -6,6 +6,7 @@ import { common, department, PRICE } from '@/shared/content';
 import { AisleMosaic, cn, container, toneBg, toneText } from '@/shared/design-system';
 import { cascade, cascadeItem } from '@/shared/motion/tokens';
 
+import { deptPhotos } from './deptPhotos';
 import { Breadcrumb, TitleGrid } from './parts';
 
 /*
@@ -14,6 +15,7 @@ import { Breadcrumb, TitleGrid } from './parts';
  */
 export function DepartmentPage({ slug }: { slug: string }) {
   const dept = getDepartment(slug)!;
+  const photo = deptPhotos[slug];
   const topics = topicsIn(slug);
   const [topic, setTopic] = useState<string | null>(null);
   const [sort, setSort] = useState<Sort>('newest');
@@ -38,30 +40,53 @@ export function DepartmentPage({ slug }: { slug: string }) {
         initial="hidden"
         animate="shown"
       >
-        <div className={cn(container, 'flex flex-col gap-6 md:flex-row md:items-end md:justify-between')}>
-          <div>
-            <motion.div variants={cascadeItem}>
-              <Breadcrumb trail={[{ href: '/departments', label: common.breadcrumbRoot }, { label: dept.name }]} />
-            </motion.div>
-            <motion.h1 variants={cascadeItem} className="display text-display-l">
-              {dept.name}
-            </motion.h1>
-            <motion.p variants={cascadeItem} className="mt-3 max-w-[44rem] text-body-m">
-              {dept.blurb}
+        <div
+          className={cn(
+            container,
+            'grid gap-6 md:gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-end lg:gap-10',
+          )}
+        >
+          <div className="flex flex-col gap-6">
+            <div>
+              <motion.div variants={cascadeItem}>
+                <Breadcrumb trail={[{ href: '/departments', label: common.breadcrumbRoot }, { label: dept.name }]} />
+              </motion.div>
+              <motion.h1 variants={cascadeItem} className="display text-display-l">
+                {dept.name}
+              </motion.h1>
+              <motion.p variants={cascadeItem} className="mt-3 max-w-[44rem] text-body-m">
+                {dept.blurb}
+              </motion.p>
+            </div>
+            <motion.p
+              variants={cascadeItem}
+              className={cn(
+                'flex shrink-0 items-baseline gap-3 self-start px-4 py-2 text-ink',
+                dept.tile === 'yellow' ? 'bg-bg' : 'bg-block-yellow',
+              )}
+            >
+              <span className="text-h4 font-bold">{department.badge(n)}</span>
+              <span className="display text-h3 text-primary">
+                {PRICE} {common.each}
+              </span>
             </motion.p>
           </div>
-          <motion.p
-            variants={cascadeItem}
-            className={cn(
-              'flex shrink-0 items-baseline gap-3 self-start px-4 py-2 text-ink md:self-auto',
-              dept.tile === 'yellow' ? 'bg-bg' : 'bg-block-yellow',
-            )}
-          >
-            <span className="text-h4 font-bold">{department.badge(n)}</span>
-            <span className="display text-h3 text-primary">
-              {PRICE} {common.each}
-            </span>
-          </motion.p>
+          {photo && (
+            <motion.img
+              variants={cascadeItem}
+              src={photo.src}
+              alt={photo.alt}
+              width={photo.width}
+              height={photo.height}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className={cn(
+                'aspect-[16/9] w-full border-2 border-ink object-cover md:aspect-[5/2] lg:aspect-[4/3]',
+                photo.position,
+              )}
+            />
+          )}
         </div>
       </motion.header>
 

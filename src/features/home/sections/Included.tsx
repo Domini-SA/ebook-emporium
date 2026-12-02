@@ -1,3 +1,4 @@
+import ereaderImg from '@/assets/photos/ereader-on-books.jpg';
 import { home } from '@/shared/content';
 import { Reveal, Section } from '@/shared/design-system';
 
@@ -13,13 +14,22 @@ export function Included() {
         {c.title}
       </Reveal>
       <Reveal i={1} className="mt-10 grid grid-cols-2 md:mt-12 lg:grid-cols-[1fr_0.62fr_0.42fr]">
-        {/* PDF + EPUB: o bloco grande, com o semicírculo azul recortando o canto. */}
-        <div className="relative col-span-2 overflow-hidden bg-block-yellow p-5 md:p-7 lg:col-span-1 lg:row-span-2 lg:flex lg:min-h-[26rem] lg:flex-col lg:justify-end">
+        {/* PDF + EPUB: o bloco grande, foto do leitor digital e o semicírculo azul recortando o canto. */}
+        <div className="relative col-span-2 overflow-hidden bg-block-yellow p-5 md:p-7 lg:col-span-1 lg:row-span-2 lg:flex lg:min-h-[34rem] lg:flex-col lg:justify-end">
+          <img
+            src={ereaderImg}
+            alt={c.formats.photoAlt}
+            width={768}
+            height={1024}
+            loading="lazy"
+            decoding="async"
+            className="relative aspect-[4/3] w-full border-2 border-ink object-cover object-[50%_22%] md:aspect-[16/9] lg:aspect-auto lg:min-h-0 lg:flex-1"
+          />
           <span
             aria-hidden
-            className="absolute -top-16 right-[-3rem] size-40 rounded-full bg-block-blue md:-top-24 md:right-0 md:size-56"
+            className="absolute -top-16 right-[-3rem] z-10 size-40 rounded-full bg-block-blue md:-top-24 md:right-0 md:size-56"
           />
-          <h3 className="relative mt-16 display text-[length:clamp(3rem,2rem+4vw,5.5rem)] leading-[0.9] lg:mt-0">
+          <h3 className="relative mt-6 display text-[length:clamp(3rem,2rem+4vw,5.5rem)] leading-[0.9] lg:mt-7">
             {c.formats.title}
           </h3>
           <p className="relative mt-3 max-w-[34rem] text-body-m">{c.formats.body}</p>
