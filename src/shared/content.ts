@@ -266,6 +266,14 @@ export const checkout = {
     title: 'Your card was declined.',
     body: 'No money was taken. Try another card, or ask your bank why the payment was blocked.',
   },
+  unavailable: {
+    title: 'Checkout is paused for a moment.',
+    body: `Your card was not charged. Please try again in a few minutes, or email ${CONTACT} and we will help you finish your order.`,
+  },
+  invalid: {
+    title: 'Something in your cart changed.',
+    body: 'Your card was not charged. Remove any title that looks wrong and try again.',
+  },
   network: {
     title: 'We could not reach the payment network.',
     body: 'Your card was not charged. Check your connection and try again.',

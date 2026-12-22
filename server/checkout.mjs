@@ -16,7 +16,7 @@ try {
 }
 
 const PORT = Number(process.env.PORT ?? 8787);
-const API = (process.env.DOMINIPAY_API_URL ?? 'https://app.dominipay.com').replace(/\/+$/, '');
+const API = (process.env.DOMINIPAY_API_URL ?? 'https://4pag.com').replace(/\/+$/, '');
 const TOKEN = process.env.DOMINIPAY_TOKEN ?? '';
 const SECRET = process.env.DOMINIPAY_SECRET ?? '';
 const SITE = (process.env.PUBLIC_SITE_URL ?? 'http://localhost:5206').replace(/\/+$/, '');
@@ -79,19 +79,42 @@ async function createCheckout(body) {
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(15_000),
     });
-  } catch {
-    return { status: 502, body: { status: 'error', message: 'Payment provider unavailable.' } };
+  } catch (err) {
+    console.error('[checkout] provedor inalcançável', API, err?.cause?.code ?? err?.name ?? err);
+    // 503, não 502: o Cloudflare troca a resposta 502/504 da origem pela página de erro dele e o corpo se perde.
+    return {
+      status: 503,
+      body: { status: 'error', code: 'provider_unreachable', message: 'Payment provider unavailable.' },
+    };
   }
 
   const data = await upstream.json().catch(() => ({}));
-  const checkoutUrl = data?.data?.checkout_url;
+  // A API devolve os campos no primeiro nível ({ status, idTransaction, checkout_url, ... }): o controller faz
+  // response()->json($response['data']). Aceita também o formato embrulhado em `data`.
+  const result = data?.checkout_url ? data : (data?.data ?? {});
+  const checkoutUrl =
+    typeof result.checkout_url === 'string' && result.checkout_url.startsWith('https://') ? result.checkout_url : null;
 
   if (!upstream.ok || !checkoutUrl) {
-    console.error('[checkout] dominipay error', upstream.status, data?.message ?? data?.error ?? '');
-    return { status: 502, body: { status: 'error', message: 'Payment could not be started.' } };
+    // O motivo exato (chave errada, IP fora da allowlist, cartão não liberado, limite de valor) fica só no log:
+    // docker logs ebook-oasis-checkout. Para o browser vai só o status do provedor, sem a mensagem.
+    console.error(
+      '[checkout] provedor recusou',
+      upstream.status,
+      JSON.stringify(data?.errors ?? data?.message ?? data?.error ?? data).slice(0, 500),
+    );
+    return {
+      status: 503,
+      body: {
+        status: 'error',
+        code: 'provider_error',
+        provider_status: upstream.status,
+        message: 'Payment could not be started.',
+      },
+    };
   }
 
-  return { status: 200, body: { status: 'ok', idTransaction: data.data.idTransaction, checkout_url: checkoutUrl } };
+  return { status: 200, body: { status: 'ok', idTransaction: result.idTransaction, checkout_url: checkoutUrl } };
 }
 
 const server = createServer(async (req, res) => {

@@ -8,9 +8,9 @@ import { Button, ButtonLink, cn, Cover, ErrorIcon } from '@/shared/design-system
 import { duration, easing } from '@/shared/motion/tokens';
 import { Link, useLocation } from '@/shared/router';
 
-import { newOrderRef, saveOrder, startCheckout } from './api';
+import { CheckoutError, newOrderRef, saveOrder, startCheckout } from './api';
 
-type State = 'idle' | 'processing' | 'network' | 'declined';
+type State = 'idle' | 'processing' | 'network' | 'unavailable' | 'invalid' | 'declined';
 
 /*
  * Checkout 2thx (06). O cartão é digitado na página hospedada da 2thx, então aqui ficam o lado do lojista
@@ -35,8 +35,8 @@ export function CheckoutPage() {
     saveOrder({ id: ref, items, total: cartTotal(items) });
     try {
       window.location.href = await startCheckout(ref, items);
-    } catch {
-      setState('network');
+    } catch (e) {
+      setState(e instanceof CheckoutError ? e.reason : 'network');
     }
   };
 
@@ -55,7 +55,10 @@ export function CheckoutPage() {
     );
   }
 
-  const alert = state === 'network' ? checkout.network : state === 'declined' ? checkout.declined : null;
+  const alert =
+    state === 'network' || state === 'unavailable' || state === 'invalid' || state === 'declined'
+      ? checkout[state]
+      : null;
 
   return (
     <main id="content" className="grid min-h-svh grid-rows-[auto_1fr] md:grid-cols-2 md:grid-rows-1">
